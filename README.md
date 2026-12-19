@@ -155,7 +155,7 @@ Com o servidor em execução, o handshake WebSocket pode ser verificado com:
 npm run check:ws101
 ```
 
-O GitHub Actions executa a instalação limpa, a suíte automatizada e a verificação do SQLite em pushes e pull requests.
+A suíte automatizada e a verificação do SQLite podem ser executadas localmente com os comandos acima.
 
 ## Estrutura
 
